@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kuiz Asas AI | Sora Malaya Skor A</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:radial-gradient(circle at top,#0b1026,#02040f);
+    color:#fff;
+}
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:40px 20px;
+}
+.header{
+    text-align:center;
+    margin-bottom:40px;
+}
+.header h1{
+    letter-spacing:2px;
+    margin-bottom:10px;
+}
+.header span{
+    font-size:14px;
+    opacity:.8;
+}
+.card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    border-radius:16px;
+    padding:25px;
+    margin-bottom:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,.4);
+}
+.question{
+    font-weight:600;
+    margin-bottom:15px;
+}
+label{
+    display:block;
+    padding:12px 15px;
+    border-radius:10px;
+    margin-bottom:10px;
+    background:rgba(255,255,255,.06);
+    cursor:pointer;
+    transition:.3s;
+}
+label:hover{
+    background:rgba(0,198,255,.25);
+}
+button{
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:14px;
+    font-size:16px;
+    font-weight:bold;
+    background:linear-gradient(135deg,#00c6ff,#0072ff);
+    color:#fff;
+    cursor:pointer;
+    margin-top:20px;
+}
+.result{
+    margin-top:35px;
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+}
+.badge{
+    display:inline-block;
+    margin-top:15px;
+    padding:14px 30px;
+    border-radius:40px;
+}
+.pass{
+    background:linear-gradient(135deg,#00ff99,#00cc66);
+    color:#002b1a;
+}
+.fail{
+    background:linear-gradient(135deg,#ff416c,#ff4b2b);
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<div class="header">
+<h1>SORA MALAYA · SKOR A</h1>
+<span>Kuiz Asas AI · Belajar Dengan Cara Betul & Selamat</span>
+</div>
+
+<form id="quiz">
+
+<div class="card">
+<div class="question">1. Apakah kelebihan utama belajar AI dengan cara betul?</div>
+<label><input type="radio" name="q0" value="1"> Menggunakan AI dengan bijak dan terkawal</label>
+<label><input type="radio" name="q0" value="0"> Bergantung sepenuhnya kepada AI</label>
+<label><input type="radio" name="q0" value="0"> Mengelak semua teknologi</label>
+</div>
+
+<div class="card">
+<div class="question">2. Mengapa keselamatan penting dalam penggunaan AI?</div>
+<label><input type="radio" name="q1" value="1"> Melindungi data dan privasi</label>
+<label><input type="radio" name="q1" value="0"> Supaya AI jadi lebih laju</label>
+<label><input type="radio" name="q1" value="0"> Untuk elak belajar</label>
+</div>
+
+<div class="card">
+<div class="question">3. AI patut digunakan sebagai?</div>
+<label><input type="radio" name="q2" value="1"> Alat bantu, bukan pengganti manusia</label>
+<label><input type="radio" name="q2" value="0"> Pengganti akal manusia</label>
+<label><input type="radio" name="q2" value="0"> Sistem tanpa kawalan</label>
+</div>
+
+<div class="card">
+<div class="question">4. Risiko jika guna AI tanpa kefahaman?</div>
+<label><input type="radio" name="q3" value="1"> Maklumat salah dan manipulasi</label>
+<label><input type="radio" name="q3" value="0"> AI jadi pintar sendiri</label>
+<label><input type="radio" name="q3" value="0"> Tiada kesan</label>
+</div>
+
+<div class="card">
+<div class="question">5. AI yang digunakan dengan betul akan?</div>
+<label><input type="radio" name="q4" value="1"> Menjimatkan masa & tingkatkan produktiviti</label>
+<label><input type="radio" name="q4" value="0"> Membuat manusia malas</label>
+<label><input type="radio" name="q4" value="0"> Menggantikan semua kerja</label>
+</div>
+
+<div class="card">
+<div class="question">6. Apakah langkah selamat sebelum guna AI?</div>
+<label><input type="radio" name="q5" value="1"> Faham fungsi & had AI</label>
+<label><input type="radio" name="q5" value="0"> Terus guna tanpa belajar</label>
+<label><input type="radio" name="q5" value="0"> Serah semua keputusan pada AI</label>
+</div>
+
+<div class="card">
+<div class="question">7. AI paling berkesan digunakan untuk?</div>
+<label><input type="radio" name="q6" value="1"> Menyokong kerja & pembelajaran</label>
+<label><input type="radio" name="q6" value="0"> Meniru manusia sepenuhnya</label>
+<label><input type="radio" name="q6" value="0"> Hiburan kosong</label>
+</div>
+
+<div class="card">
+<div class="question">8. Etika penting dalam AI kerana?</div>
+<label><input type="radio" name="q7" value="1"> Mengelakkan salah guna teknologi</label>
+<label><input type="radio" name="q7" value="0"> Melambatkan inovasi</label>
+<label><input type="radio" name="q7" value="0"> Tidak relevan</label>
+</div>
+
+<div class="card">
+<div class="question">9. Siapa yang patut belajar asas AI?</div>
+<label><input type="radio" name="q8" value="1"> Semua lapisan masyarakat</label>
+<label><input type="radio" name="q8" value="0"> Programmer sahaja</label>
+<label><input type="radio" name="q8" value="0"> Golongan tertentu sahaja</label>
+</div>
+
+<div class="card">
+<div class="question">10. Hasil belajar AI dengan cara betul ialah?</div>
+<label><input type="radio" name="q9" value="1"> Keyakinan & kawalan penggunaan AI</label>
+<label><input type="radio" name="q9" value="0"> Kebergantungan penuh</label>
+<label><input type="radio" name="q9" value="0"> Kekeliruan teknologi</label>
+</div>
+
+<button type="button" onclick="submitQuiz()">Hantar Jawapan</button>
+<div id="result" class="result"></div>
+
+</form>
+</div>
+
+<script>
+function submitQuiz(){
+let score=0;
+for(let i=0;i<10;i++){
+const q=document.querySelector(`input[name="q${i}"]:checked`);
+if(q && q.value==="1") score++;
+}
+const percent=score*10;
+const result=document.getElementById("result");
+
+if(percent>=80){
+result.innerHTML=`Skor Anda: ${percent}%<br>
+<span class="badge pass">✅ LULUS — Tahap Skor A</span>`;
+}else{
+result.innerHTML=`Skor Anda: ${percent}%<br>
+<span class="badge fail">❌ GAGAL — Sila Cuba Lagi</span>`;
+}
+}
+</script>
+
+</body>
+</html>
